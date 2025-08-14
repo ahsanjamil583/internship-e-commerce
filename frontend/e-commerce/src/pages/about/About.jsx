@@ -68,7 +68,7 @@ export default function About() {
               <p>
                 LinkedIn:{" "}
                 <a
-                  href="https://linkedin.com/in/yourprofile"
+                  href="https://linkedin.com/in/ahsanjamil"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-indigo-600 hover:underline"
@@ -79,7 +79,7 @@ export default function About() {
               <p>
                 GitHub:{" "}
                 <a
-                  href="https://github.com/yourusername"
+                  href="https://github.com/ahsanjamil583"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-indigo-600 hover:underline"
